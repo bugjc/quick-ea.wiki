@@ -1,1 +1,1 @@
-Welcome to the quick-ea wiki!
+快速开始企业架构开发
